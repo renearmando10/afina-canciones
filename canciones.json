@@ -1,0 +1,11 @@
+{
+ "v": 1,
+ "nota": "Canciones extra de Afina y Descubre y RaynMusic. Se añaden al final, nunca se borran ni se cambian de orden. Datos comprobados en dos fuentes.",
+ "canciones": [
+  {"d":"2026-11-19","s":"Hasta la raíz","a":"Natalia Lafourcade","al":"Hasta la raíz (2015)","f":"En los Grammy Latinos de 2015 ganó Grabación del Año y Canción del Año. La compuso con Leonel García.","fe":"At the 2015 Latin Grammys it won Record of the Year and Song of the Year. She wrote it with Leonel García.","g":"cant","m":"calm","l":"es"},
+  {"d":"2026-11-19","s":"Nterini","a":"Fatoumata Diawara","al":"Fenfo (2018)","f":"El título significa «mi amor, mi confidente» en bambara. El disco Fenfo estuvo nominado al Grammy al mejor álbum de música del mundo.","fe":"The title means 'my love, my confidant' in Bambara. The album Fenfo was nominated for the Grammy for Best World Music Album.","g":"world","m":"calm","l":"other"},
+  {"d":"2026-11-19","s":"La rumba me llamo yo","a":"Daymé Arocena","al":"Cubafonía (2017)","f":"Según contó la cantante cubana, la canción nació de un sueño en el que unos santeros le leían su futuro.","fe":"The Cuban singer has said the song was inspired by a dream in which Santería priests read her future.","g":"jazz","m":"dance","l":"es"},
+  {"d":"2026-11-19","s":"Deran Deran Alkheir","a":"Bombino","al":"Deran (2018)","f":"Grabado en Casablanca y cantado en tamasheq, la lengua tuareg. Con este disco, Bombino fue el primer artista de Níger nominado a un Grammy.","fe":"Recorded in Casablanca and sung in Tamasheq, the Tuareg language. With this album Bombino became the first artist from Niger nominated for a Grammy.","g":"world","m":"intense","l":"other"},
+  {"d":"2026-11-19","s":"Beautiful Tango","a":"Hindi Zahra","al":"Handmade (2010)","f":"El videoclip lo dirigió el cineasta Tony Gatlif. El disco Handmade ganó el Premio Constantin en 2010 y la Victoire de la Musique al mejor álbum de música del mundo en 2011.","fe":"The music video was directed by filmmaker Tony Gatlif. The album Handmade won the Prix Constantin in 2010 and the Victoire de la Musique for Best World Music Album in 2011.","g":"indie","m":"calm","l":"en"}
+ ]
+}
