@@ -738,6 +738,61 @@
    "g": "world",
    "m": "calm",
    "l": "instr"
+  },
+  {
+   "d": "2026-12-23",
+   "s": "Descarga cubana",
+   "a": "Cachao y su Ritmo Caliente",
+   "al": "Cuban Jam Sessions in Miniature «Descargas» (1957)",
+   "f": "El disco se grabó en La Habana de madrugada, desde las 4, cuando los músicos ya habían terminado de tocar en los clubes nocturnos.",
+   "fe": "The album was recorded in Havana in the early hours, starting at 4 a.m., after the musicians had finished playing in the nightclubs.",
+   "g": "lat",
+   "m": "dance",
+   "l": "instr"
+  },
+  {
+   "d": "2026-12-23",
+   "s": "Tzenni",
+   "a": "Noura Mint Seymali",
+   "al": "Tzenni (2014)",
+   "f": "«Tzenni» significa «girar» en hassanía, el árabe de Mauritania, y es también el nombre de un baile tradicional del país.",
+   "fe": "'Tzenni' means 'to spin' in Hassaniya, the Arabic of Mauritania, and is also the name of a traditional dance from the country.",
+   "g": "world",
+   "m": "intense",
+   "l": "other"
+  },
+  {
+   "d": "2026-12-23",
+   "s": "Bird's Lament",
+   "a": "Moondog",
+   "al": "Moondog (1969)",
+   "f": "Es un homenaje al saxofonista Charlie Parker, apodado «Bird». Treinta años después, Mr. Scruff usó un fragmento en «Get a Move On!» (1999).",
+   "fe": "It is a tribute to saxophonist Charlie Parker, nicknamed 'Bird'. Thirty years later, Mr. Scruff sampled it in 'Get a Move On!' (1999).",
+   "g": "jazz",
+   "m": "calm",
+   "l": "instr"
+  },
+  {
+   "d": "2026-12-23",
+   "s": "Tir Ha Mor",
+   "a": "Gwenno",
+   "al": "Le Kov (2018)",
+   "f": "El título significa «tierra y mar» en córnico, la lengua en la que está cantado todo el disco. Se inspira en el pintor Peter Lanyon, que volaba en planeador para ver el paisaje desde el aire.",
+   "fe": "The title means 'land and sea' in Cornish, the language the whole album is sung in. It was inspired by painter Peter Lanyon, who flew gliders to see the landscape from the air.",
+   "g": "indie",
+   "m": "calm",
+   "l": "other"
+  },
+  {
+   "d": "2026-12-23",
+   "s": "Te recuerdo Amanda",
+   "a": "Víctor Jara",
+   "al": "Pongo en tus manos abiertas (1969)",
+   "f": "Los protagonistas, Amanda y Manuel, llevan los nombres de los padres de Víctor Jara: Amanda Martínez y Manuel Jara.",
+   "fe": "The main characters, Amanda and Manuel, bear the names of Víctor Jara's parents: Amanda Martínez and Manuel Jara.",
+   "g": "cant",
+   "m": "calm",
+   "l": "es"
   }
  ]
 }
