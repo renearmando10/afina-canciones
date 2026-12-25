@@ -848,6 +848,61 @@
    "g": "reggae",
    "m": "calm",
    "l": "instr"
+  },
+  {
+   "d": "2026-12-25",
+   "s": "Bacalao con pan",
+   "a": "Irakere",
+   "al": "Grupo Irakere (1974)",
+   "f": "Abre el primer LP de Irakere, la banda de Chucho Valdés. La canta Óscar Valdés y en ella suenan los batá, los tambores sagrados de la santería.",
+   "fe": "It opens the first LP by Irakere, Chucho Valdés's band. Óscar Valdés sings it, and it features batá, the sacred drums of Santería.",
+   "g": "lat",
+   "m": "dance",
+   "l": "es"
+  },
+  {
+   "d": "2026-12-25",
+   "s": "Shinzo no Tobira",
+   "a": "Mariah",
+   "al": "Utakata no Hibi (1983)",
+   "f": "El grupo es japonés, pero la canción se canta en armenio. La voz es de Julie Fowell, que era artista visual y no cantante profesional.",
+   "fe": "The band is Japanese, but the song is sung in Armenian. The voice is Julie Fowell's, a visual artist rather than a professional singer.",
+   "g": "elec",
+   "m": "calm",
+   "l": "other"
+  },
+  {
+   "d": "2026-12-25",
+   "s": "Sube a nacer conmigo hermano",
+   "a": "Los Jaivas",
+   "al": "Alturas de Macchu Picchu (1981)",
+   "f": "La letra es de Pablo Neruda, de su «Canto general». En 1981 el grupo chileno tocó el disco en las ruinas de Machu Picchu para un especial de televisión presentado por Mario Vargas Llosa.",
+   "fe": "The words are by Pablo Neruda, from his 'Canto General'. In 1981 the Chilean band played the album at the ruins of Machu Picchu for a TV special presented by Mario Vargas Llosa.",
+   "g": "rock",
+   "m": "intense",
+   "l": "es"
+  },
+  {
+   "d": "2026-12-25",
+   "s": "Obaa Sima",
+   "a": "Ata Kak",
+   "al": "Obaa Sima (1994)",
+   "f": "El ghanés Ata Kak la grabó en Toronto y solo se hicieron unas 50 casetes, de las que se vendieron tres. Años después, un coleccionista encontró una en un puesto callejero de Ghana y el disco se reeditó en 2015.",
+   "fe": "Ghana's Ata Kak recorded it in Toronto, and only about 50 cassettes were made, of which three were sold. Years later a collector found one at a roadside stall in Ghana, and the album was reissued in 2015.",
+   "g": "elec",
+   "m": "dance",
+   "l": "other"
+  },
+  {
+   "d": "2026-12-25",
+   "s": "Comme à la radio",
+   "a": "Brigitte Fontaine",
+   "al": "Comme à la radio (1969)",
+   "f": "La cantante francesa la grabó con Areski y con el Art Ensemble of Chicago, un grupo de jazz de vanguardia. Antes habían compartido escenario en el teatro Vieux-Colombier de París.",
+   "fe": "The French singer recorded it with Areski and the Art Ensemble of Chicago, an avant-garde jazz group. They had already shared the stage at the Vieux-Colombier theatre in Paris.",
+   "g": "jazz",
+   "m": "calm",
+   "l": "other"
   }
  ]
 }
