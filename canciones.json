@@ -1013,6 +1013,61 @@
    "g": "world",
    "m": "dance",
    "l": "other"
+  },
+  {
+   "d": "2026-12-28",
+   "s": "Bibisa",
+   "a": "Roberto Fonseca feat. Fatoumata Diawara",
+   "al": "Yo (2012)",
+   "f": "El pianista cubano Roberto Fonseca invitó a cantar a la maliense Fatoumata Diawara. El disco fue candidato al Grammy de 2014 al mejor álbum de jazz latino.",
+   "fe": "Cuban pianist Roberto Fonseca invited Malian singer Fatoumata Diawara to sing on it. The album was nominated for the 2014 Grammy for Best Latin Jazz Album.",
+   "g": "jazz",
+   "m": "dance",
+   "l": "other"
+  },
+  {
+   "d": "2026-12-28",
+   "s": "Preciso me encontrar",
+   "a": "Cartola",
+   "al": "Cartola (1976)",
+   "f": "Aunque muchos creen que es de Cartola, la escribió otro sambista, Candeia. Décadas después sonó en la película «Ciudad de Dios» (2002).",
+   "fe": "Many people think Cartola wrote it, but it is by another samba composer, Candeia. Decades later it featured in the film City of God (2002).",
+   "g": "cant",
+   "m": "calm",
+   "l": "pt"
+  },
+  {
+   "d": "2026-12-28",
+   "s": "Pilentze Pee",
+   "a": "Le Mystère des Voix Bulgares",
+   "al": "Le Mystère des Voix Bulgares (1975)",
+   "f": "El fundador del sello 4AD descubrió este coro búlgaro gracias a una cinta que le puso Peter Murphy, cantante de Bauhaus. En 1986 reeditó el disco y lo dio a conocer a un público nuevo.",
+   "fe": "The founder of the 4AD label discovered this Bulgarian choir through a tape played to him by Peter Murphy, the singer of Bauhaus. In 1986 he reissued the album and brought it to a new audience.",
+   "g": "world",
+   "m": "intense",
+   "l": "other"
+  },
+  {
+   "d": "2026-12-28",
+   "s": "Wiyathul",
+   "a": "Geoffrey Gurrumul Yunupingu",
+   "al": "Gurrumul (2008)",
+   "f": "Gurrumul, músico aborigen australiano ciego de nacimiento, era zurdo y tocaba una guitarra de diestro puesta al revés.",
+   "fe": "Gurrumul, an Aboriginal Australian musician born blind, was left-handed and played a right-handed guitar upside down.",
+   "g": "folk",
+   "m": "calm",
+   "l": "other"
+  },
+  {
+   "d": "2026-12-28",
+   "s": "Paradiso",
+   "a": "Konono Nº1",
+   "al": "Congotronics (2004)",
+   "f": "Este grupo de Kinsasa amplifica sus likembés (pianos de pulgar) con micrófonos caseros hechos con imanes de piezas viejas de coche.",
+   "fe": "This Kinshasa band amplifies its likembés (thumb pianos) with homemade microphones built from magnets salvaged from old car parts.",
+   "g": "world",
+   "m": "dance",
+   "l": "other"
   }
  ]
 }
