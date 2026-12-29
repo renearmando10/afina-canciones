@@ -1068,6 +1068,61 @@
    "g": "world",
    "m": "dance",
    "l": "other"
+  },
+  {
+   "d": "2026-12-29",
+   "s": "El cuarto de Tula",
+   "a": "Buena Vista Social Club",
+   "al": "Buena Vista Social Club (1997)",
+   "f": "En 2021, por los 25 años de las sesiones, se publicó un vídeo inédito de esta canción filmado durante la grabación del disco en La Habana, en 1996.",
+   "fe": "In 2021, for the 25th anniversary of the sessions, a previously unseen video of this song was released, filmed while the album was being recorded in Havana in 1996.",
+   "g": "lat",
+   "m": "dance",
+   "l": "es"
+  },
+  {
+   "d": "2026-12-29",
+   "s": "Tudo Que Você Podia Ser",
+   "a": "Milton Nascimento y Lô Borges",
+   "al": "Clube da Esquina (1972)",
+   "f": "Abre el disco «Clube da Esquina». Los dos niños de la portada no son Milton y Lô, como creyó mucha gente: son Cacau y Tonho, a quienes el fotógrafo Cafi retrató al borde de un camino.",
+   "fe": "It opens the album “Clube da Esquina”. The two boys on the cover are not Milton and Lô, as many believed: they are Cacau and Tonho, photographed by Cafi at the side of a country road.",
+   "g": "cant",
+   "m": "calm",
+   "l": "pt"
+  },
+  {
+   "d": "2026-12-29",
+   "s": "Centro di gravità permanente",
+   "a": "Franco Battiato",
+   "al": "La voce del padrone (1981)",
+   "f": "Pertenece a «La voce del padrone», el primer álbum italiano que superó el millón de copias vendidas.",
+   "fe": "It comes from “La voce del padrone”, the first Italian album to sell more than one million copies.",
+   "g": "cant",
+   "m": "dance",
+   "l": "other"
+  },
+  {
+   "d": "2026-12-29",
+   "s": "The Word II",
+   "a": "Shigeo Sekito",
+   "al": "Special Sound Series Vol. 2: The Word (1975)",
+   "f": "Sekito la grabó con un Electone, el órgano electrónico de Yamaha. Décadas después, Mac DeMarco se basó en su melodía para «Chamber of Reflection» (2014).",
+   "fe": "Sekito recorded it on an Electone, Yamaha's electronic organ. Decades later, Mac DeMarco based “Chamber of Reflection” (2014) on its melody.",
+   "g": "elec",
+   "m": "calm",
+   "l": "instr"
+  },
+  {
+   "d": "2026-12-29",
+   "s": "Fisherman",
+   "a": "The Congos",
+   "al": "Heart of the Congos (1977)",
+   "f": "La produjo Lee «Scratch» Perry. En 2006 el sello Blood and Fire publicó «Fisherman Style», un disco entero de versiones sobre su ritmo, con Horace Andy y Big Youth entre otros.",
+   "fe": "It was produced by Lee “Scratch” Perry. In 2006 the Blood and Fire label released “Fisherman Style”, a whole album of versions built on its rhythm, with Horace Andy and Big Youth among others.",
+   "g": "reggae",
+   "m": "calm",
+   "l": "en"
   }
  ]
 }
