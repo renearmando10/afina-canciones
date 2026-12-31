@@ -1178,6 +1178,61 @@
    "g": "world",
    "m": "calm",
    "l": "other"
+  },
+  {
+   "d": "2026-12-31",
+   "s": "Melodía del Río",
+   "a": "Rubén González",
+   "al": "Introducing... Rubén González (1997)",
+   "f": "El disco se grabó en directo y sin añadidos en solo dos días, en los estudios EGREM de La Habana, justo al terminar las sesiones de Buena Vista Social Club.",
+   "fe": "The album was recorded live with no overdubs in just two days at Havana's EGREM studios, right after the Buena Vista Social Club sessions.",
+   "g": "lat",
+   "m": "calm",
+   "l": "instr"
+  },
+  {
+   "d": "2026-12-31",
+   "s": "Trilha de Sumé",
+   "a": "Lula Côrtes y Zé Ramalho",
+   "al": "Paêbirú (1975)",
+   "f": "Una inundación en Recife destruyó gran parte de la tirada original del disco. Por eso los ejemplares que se salvaron son hoy piezas de coleccionista muy caras.",
+   "fe": "A flood in Recife destroyed much of the album's original pressing. That is why the surviving copies are now very expensive collector's items.",
+   "g": "rock",
+   "m": "intense",
+   "l": "pt"
+  },
+  {
+   "d": "2026-12-31",
+   "s": "Vitamin C",
+   "a": "Can",
+   "al": "Ege Bamyası (1972)",
+   "f": "El título del disco significa «okra del Egeo» en turco, y en la portada aparece justamente una lata de esa verdura.",
+   "fe": "The album title means “Aegean okra” in Turkish, and the cover shows precisely a can of that vegetable.",
+   "g": "rock",
+   "m": "dance",
+   "l": "en"
+  },
+  {
+   "d": "2026-12-31",
+   "s": "Txoria txori",
+   "a": "Mikel Laboa",
+   "al": "Bat-Hiru (1974)",
+   "f": "La letra es un poema de Joxean Artze que Laboa descubrió impreso en las servilletas de un restaurante de San Sebastián, en los años sesenta.",
+   "fe": "The lyrics are a poem by Joxean Artze that Laboa discovered printed on the napkins of a San Sebastián restaurant in the 1960s.",
+   "g": "cant",
+   "m": "calm",
+   "l": "other"
+  },
+  {
+   "d": "2026-12-31",
+   "s": "Bi Lambam",
+   "a": "Toumani Diabaté y Ballaké Sissoko",
+   "al": "New Ancient Strings (1999)",
+   "f": "Es un dúo de koras, el arpa-laúd de África occidental. El disco se inspira en «Ancient Strings», un álbum de 1970 en el que tocaban los padres de los dos músicos.",
+   "fe": "It is a duet for koras, the West African harp-lute. The album was inspired by “Ancient Strings”, a 1970 record featuring both musicians' fathers.",
+   "g": "world",
+   "m": "calm",
+   "l": "instr"
   }
  ]
 }
