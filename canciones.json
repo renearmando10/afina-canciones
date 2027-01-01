@@ -1233,6 +1233,61 @@
    "g": "world",
    "m": "calm",
    "l": "instr"
+  },
+  {
+   "d": "2027-01-01",
+   "s": "Unicornio",
+   "a": "Silvio Rodríguez",
+   "al": "Unicornio (1982)",
+   "f": "Silvio se la dedicó a su amigo Roque Dalton, poeta salvadoreño asesinado en su país. Es la canción que cierra el disco del mismo nombre.",
+   "fe": "Silvio dedicated it to his friend Roque Dalton, a Salvadoran poet who was killed in his home country. It is the closing track of the album of the same name.",
+   "g": "cant",
+   "m": "calm",
+   "l": "es"
+  },
+  {
+   "d": "2027-01-01",
+   "s": "Pequeño vals vienés",
+   "a": "Enrique Morente y Lagartija Nick",
+   "al": "Omega (1996)",
+   "f": "La letra es un poema de Federico García Lorca y la música es de Leonard Cohen, que ya lo había adaptado al inglés en «Take This Waltz».",
+   "fe": "The lyrics are a poem by Federico García Lorca and the music is by Leonard Cohen, who had already adapted it into English as “Take This Waltz”.",
+   "g": "fla",
+   "m": "intense",
+   "l": "es"
+  },
+  {
+   "d": "2027-01-01",
+   "s": "Mona Ki Ngi Xica",
+   "a": "Bonga",
+   "al": "Angola 72 (1972)",
+   "f": "Está cantada en kimbundu, una lengua de Angola, y el título significa más o menos «el hijo que dejo atrás». Bonga grabó el disco en Róterdam, en el exilio.",
+   "fe": "It is sung in Kimbundu, a language of Angola, and the title roughly means “the child I leave behind”. Bonga recorded the album in Rotterdam, in exile.",
+   "g": "world",
+   "m": "calm",
+   "l": "other"
+  },
+  {
+   "d": "2027-01-01",
+   "s": "Dove",
+   "a": "Cymande",
+   "al": "Cymande (1972)",
+   "f": "Los Fugees usaron un sample de esta canción en «The Score», el tema que da título a su famoso disco de 1996.",
+   "fe": "The Fugees sampled this song on “The Score”, the title track of their famous 1996 album.",
+   "g": "rnb",
+   "m": "calm",
+   "l": "instr"
+  },
+  {
+   "d": "2027-01-01",
+   "s": "Kongurei",
+   "a": "Huun-Huur-Tu",
+   "al": "60 Horses in My Herd (1993)",
+   "f": "El grupo es de Tuvá, en Siberia. Su nombre alude a los rayos de luz que se ven separados sobre la estepa al salir o ponerse el sol.",
+   "fe": "The group comes from Tuva, in Siberia. Its name refers to the separated rays of light seen over the steppe around sunrise or sunset.",
+   "g": "folk",
+   "m": "calm",
+   "l": "other"
   }
  ]
 }
