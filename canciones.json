@@ -1288,6 +1288,61 @@
    "g": "folk",
    "m": "calm",
    "l": "other"
+  },
+  {
+   "d": "2027-01-02",
+   "s": "Puro teatro",
+   "a": "La Lupe",
+   "al": "La Lupe es la Reina (1969)",
+   "f": "Pedro Almodóvar la usó en su película «Mujeres al borde de un ataque de nervios» (1988), y muchos descubrieron así la voz de esta cantante cubana exiliada.",
+   "fe": "Pedro Almodóvar used it in his 1988 film “Women on the Verge of a Nervous Breakdown”, which is how many people discovered this exiled Cuban singer's voice.",
+   "g": "lat",
+   "m": "intense",
+   "l": "es"
+  },
+  {
+   "d": "2027-01-02",
+   "s": "Sonido Amazónico",
+   "a": "Chicha Libre",
+   "al": "¡Sonido Amazónico! (2008)",
+   "f": "Chicha Libre es un grupo de Brooklyn. Aquí versiona un clásico de la cumbia amazónica peruana de los años 70, de Los Wembler's de Iquitos.",
+   "fe": "Chicha Libre is a Brooklyn band. Here they cover a 1970s classic of Peruvian Amazonian cumbia by Los Wembler's de Iquitos.",
+   "g": "cumbia",
+   "m": "dance",
+   "l": "instr"
+  },
+  {
+   "d": "2027-01-02",
+   "s": "Plantasia",
+   "a": "Mort Garson",
+   "al": "Mother Earth's Plantasia (1976)",
+   "f": "El disco está hecho con un sintetizador Moog y pensado para que lo escuchen las plantas. Se conseguía en una tienda de plantas de Los Ángeles llamada Mother Earth.",
+   "fe": "The album was made with a Moog synthesizer and meant for plants to listen to. People got it at a Los Angeles plant shop called Mother Earth.",
+   "g": "elec",
+   "m": "calm",
+   "l": "instr"
+  },
+  {
+   "d": "2027-01-02",
+   "s": "Jaan Pehechan Ho",
+   "a": "Mohammed Rafi",
+   "al": "Gumnaam (1965)",
+   "f": "Es un número de baile de la película india «Gumnaam». Décadas después apareció en la escena inicial de «Ghost World», donde la protagonista lo baila en su cuarto.",
+   "fe": "It is a dance number from the Indian film “Gumnaam”. Decades later it appeared in the opening scene of “Ghost World”, where the main character dances along to it in her room.",
+   "g": "world",
+   "m": "dance",
+   "l": "other"
+  },
+  {
+   "d": "2027-01-02",
+   "s": "Ievan polkka",
+   "a": "Loituma",
+   "al": "Loituma (1995)",
+   "f": "Este cuarteto finlandés la canta a voces. Años después se hizo famosa en internet por una animación en bucle de una chica de anime que hace girar un puerro.",
+   "fe": "This Finnish quartet sings it in vocal harmony. Years later it became famous online through a looping animation of an anime girl twirling a leek.",
+   "g": "folk",
+   "m": "dance",
+   "l": "other"
   }
  ]
 }
